@@ -1,0 +1,210 @@
+{
+  "ioc_counts": {
+    "198.51.100.77": 10,
+    "x7q2m9k4v1b8n3j6w0t5y8r2e7u4i9o1p3s5d8f2g6h4.example.com:53": 5,
+    "credential_dumping": 5,
+    "unexpected_listener": 5,
+    "integrity_baseline": 2
+  },
+  "decisions": [
+    {
+      "alert_id": "8f8f1375b9e8",
+      "action": "Action.ALERT",
+      "score": 0.787,
+      "rationale": "category=c2_beacon severity=3 score=0.79 -> alert",
+      "pushed_to": []
+    },
+    {
+      "alert_id": "bc8ebac90750",
+      "action": "Action.ALERT",
+      "score": 0.747,
+      "rationale": "category=dns_tunneling severity=3 score=0.75 -> alert",
+      "pushed_to": []
+    },
+    {
+      "alert_id": "47b263445bd8",
+      "action": "Action.ALERT",
+      "score": 0.747,
+      "rationale": "category=known_bad_ip severity=3 score=0.75 -> alert",
+      "pushed_to": []
+    },
+    {
+      "alert_id": "fd25aac8a201",
+      "action": "Action.BLOCK_IP",
+      "score": 0.977,
+      "rationale": "category=credential_dumping severity=4 score=0.98 -> block_ip",
+      "pushed_to": []
+    },
+    {
+      "alert_id": "86885711a643",
+      "action": "Action.MONITOR",
+      "score": 0.297,
+      "rationale": "category=unexpected_listener severity=2 score=0.30 -> monitor",
+      "pushed_to": []
+    },
+    {
+      "alert_id": "a13e782d8a67",
+      "action": "Action.MONITOR",
+      "score": 0.087,
+      "rationale": "category=integrity_baseline severity=0 score=0.09 -> monitor",
+      "pushed_to": []
+    },
+    {
+      "alert_id": "f83c708ec075",
+      "action": "Action.BLOCK_IP",
+      "score": 0.887,
+      "rationale": "category=c2_beacon severity=3 score=0.89 -> block_ip",
+      "pushed_to": [
+        "palo_alto",
+        "checkpoint",
+        "zscaler",
+        "fortinet"
+      ]
+    },
+    {
+      "alert_id": "4edcde4c0785",
+      "action": "Action.ALERT",
+      "score": 0.797,
+      "rationale": "category=dns_tunneling severity=3 score=0.80 -> alert",
+      "pushed_to": []
+    },
+    {
+      "alert_id": "a286ab34fac6",
+      "action": "Action.ALERT",
+      "score": 0.847,
+      "rationale": "category=known_bad_ip severity=3 score=0.85 -> alert",
+      "pushed_to": []
+    },
+    {
+      "alert_id": "9d13705ab853",
+      "action": "Action.BLOCK_IP",
+      "score": 1.0,
+      "rationale": "category=credential_dumping severity=4 score=1.00 -> block_ip",
+      "pushed_to": []
+    },
+    {
+      "alert_id": "a0e0f2a7f98a",
+      "action": "Action.MONITOR",
+      "score": 0.347,
+      "rationale": "category=unexpected_listener severity=2 score=0.35 -> monitor",
+      "pushed_to": []
+    },
+    {
+      "alert_id": "2795ed87d54f",
+      "action": "Action.BLOCK_IP",
+      "score": 0.986,
+      "rationale": "category=c2_beacon severity=3 score=0.99 -> block_ip",
+      "pushed_to": []
+    },
+    {
+      "alert_id": "b14485d40330",
+      "action": "Action.ALERT",
+      "score": 0.846,
+      "rationale": "category=dns_tunneling severity=3 score=0.85 -> alert",
+      "pushed_to": []
+    },
+    {
+      "alert_id": "30209933587e",
+      "action": "Action.BLOCK_IP",
+      "score": 0.946,
+      "rationale": "category=known_bad_ip severity=3 score=0.95 -> block_ip",
+      "pushed_to": []
+    },
+    {
+      "alert_id": "6a6143d84452",
+      "action": "Action.BLOCK_IP",
+      "score": 1.0,
+      "rationale": "category=credential_dumping severity=4 score=1.00 -> block_ip",
+      "pushed_to": []
+    },
+    {
+      "alert_id": "792829679358",
+      "action": "Action.MONITOR",
+      "score": 0.396,
+      "rationale": "category=unexpected_listener severity=2 score=0.40 -> monitor",
+      "pushed_to": []
+    },
+    {
+      "alert_id": "9021474c217a",
+      "action": "Action.BLOCK_IP",
+      "score": 1.0,
+      "rationale": "category=c2_beacon severity=3 score=1.00 -> block_ip",
+      "pushed_to": []
+    },
+    {
+      "alert_id": "fbbfd84a7d5b",
+      "action": "Action.BLOCK_IP",
+      "score": 0.896,
+      "rationale": "category=dns_tunneling severity=3 score=0.90 -> block_ip",
+      "pushed_to": []
+    },
+    {
+      "alert_id": "658f808c8136",
+      "action": "Action.BLOCK_IP",
+      "score": 0.996,
+      "rationale": "category=known_bad_ip severity=3 score=1.00 -> block_ip",
+      "pushed_to": []
+    },
+    {
+      "alert_id": "3079ba959a64",
+      "action": "Action.BLOCK_IP",
+      "score": 1.0,
+      "rationale": "category=credential_dumping severity=4 score=1.00 -> block_ip",
+      "pushed_to": []
+    },
+    {
+      "alert_id": "f57b169cef72",
+      "action": "Action.MONITOR",
+      "score": 0.446,
+      "rationale": "category=unexpected_listener severity=2 score=0.45 -> monitor",
+      "pushed_to": []
+    },
+    {
+      "alert_id": "04801b83194c",
+      "action": "Action.MONITOR",
+      "score": 0.136,
+      "rationale": "category=integrity_baseline severity=0 score=0.14 -> monitor",
+      "pushed_to": []
+    },
+    {
+      "alert_id": "9b20b378ce2e",
+      "action": "Action.BLOCK_IP",
+      "score": 1.0,
+      "rationale": "category=c2_beacon severity=3 score=1.00 -> block_ip",
+      "pushed_to": []
+    },
+    {
+      "alert_id": "98e60b9a9862",
+      "action": "Action.BLOCK_IP",
+      "score": 0.946,
+      "rationale": "category=dns_tunneling severity=3 score=0.95 -> block_ip",
+      "pushed_to": []
+    },
+    {
+      "alert_id": "4a8dc764820f",
+      "action": "Action.BLOCK_IP",
+      "score": 0.996,
+      "rationale": "category=known_bad_ip severity=3 score=1.00 -> block_ip",
+      "pushed_to": []
+    },
+    {
+      "alert_id": "404739828274",
+      "action": "Action.BLOCK_IP",
+      "score": 1.0,
+      "rationale": "category=credential_dumping severity=4 score=1.00 -> block_ip",
+      "pushed_to": []
+    },
+    {
+      "alert_id": "23dec7258744",
+      "action": "Action.MONITOR",
+      "score": 0.496,
+      "rationale": "category=unexpected_listener severity=2 score=0.50 -> monitor",
+      "pushed_to": []
+    }
+  ],
+  "cycles": 5,
+  "push_cooldown": 3600.0,
+  "pushed": {
+    "198.51.100.77": 1798285434.2708926
+  }
+}

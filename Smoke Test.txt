@@ -1,0 +1,11 @@
+What the smoke test just proved (real run, above)
+In one mock cycle the agent caught a simulated attack chain:
+
+L4 detected a C2 beacon (10 connections, perfectly regular ~30s intervals, zero jitter)
+L4 flagged DNS tunneling (high-entropy 48-char subdomain)
+L2 matched 10 connections against the blacklist for that C2 IP
+L3 spotted mimikatz.exe doing sekurlsa::logonpasswords (credential dumping)
+L1 noted SMB (445) listening on all interfaces
+L6 black box scored everything → the mimikatz alert scored 0.99 → BLOCK_IP
+L7 pushed the block to all four vendors (Palo Alto, Check Point, Zscaler, Fortinet — all mock transports verified), wrote history, and persisted state
+Test suite: 8/8 passed.

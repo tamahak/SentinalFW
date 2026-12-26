@@ -1,0 +1,28 @@
+{
+  "mode": "mock",
+  "interval_seconds": 60,
+  "history_file": "sentinel_history.json",
+  "integrity_manifest": "sentinel_manifest.json",
+  "report_file": "sentinel_last_report.json",
+  "push_cooldown_seconds": 3600,
+  "rust_helper": "rust/sentinel-integrity/target/release/sentinel-integrity.exe",
+  "layers": {
+    "perimeter": true,
+    "threat_intel": true,
+    "behavioral": true,
+    "network_anomaly": true,
+    "integrity": true,
+    "blackbox": true,
+    "adaptive": true
+  },
+  "intel_feeds": [
+    "https://sslbl.abuse.ch/blacklist/sslipblacklist.csv",
+    "https://feodotracker.abuse.ch/downloads/ipblocklist.csv"
+  ],
+  "integrations": {
+    "palo_alto":  { "enabled": false, "mock": true, "host": "", "api_key": "", "vsys": "vsys1" },
+    "checkpoint": { "enabled": false, "mock": true, "host": "", "api_key": "", "port": 443 },
+    "zscaler":    { "enabled": false, "mock": true, "host": "", "api_key": "", "zscaler_api_key": "" },
+    "fortinet":   { "enabled": false, "mock": true, "host": "", "api_key": "", "vdom": "root" }
+  }
+}

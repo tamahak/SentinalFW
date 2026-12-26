@@ -1,0 +1,5 @@
+requests>=2.31
+psutil>=5.9        # optional: real network/process observation on Windows
+# Build-time only:
+# cython>=3.0
+# pyinstaller>=6.0
